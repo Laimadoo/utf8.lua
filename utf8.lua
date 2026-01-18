@@ -383,13 +383,5 @@ utf8.chars = function(str)
     return utf8_chars, {str, 1}, 0, 0
 end
 
-
-
-for pos, char in utf8.chars("飞机最稳定的零风险捞偏门项目🧧大量找人合作，日入800+🧧") do
-    print(char)
-end
-
-
-
 -- RETURN
 return utf8
