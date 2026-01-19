@@ -291,7 +291,7 @@ local m_sub = function(s, i, j, offset)
     if not n or n > #s then return end
     
     local b = byte(s, n)
-    charlen = assert2(len_tab[b], "invalid utf8 string")
+    local charlen = assert2(len_tab[b], "invalid utf8 string")
     
     return sub(s, startPos, n + charlen - 1)
 end
@@ -303,7 +303,7 @@ utf8.sub = function(s, i, j, offset)
     if not n or n > #s then return end
     
     local b = byte(s, n)
-    charlen = assert2(len_tab[b], "invalid utf8 string")
+    local charlen = assert2(len_tab[b], "invalid utf8 string")
     
     return sub(s, n, n + charlen - 1)
 end
